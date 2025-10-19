@@ -1,0 +1,42 @@
+import React from 'react';
+import Header from './component/Header';
+import Hero from './component/Hero';
+import ContractFrom from './component/ContractFrom';
+import Footer from './component/footer';
+import './App.css';
+
+
+
+const App = () => {
+
+
+
+  let marks=60;
+  return (
+    <div>
+      <Header/>
+      <Hero/>
+      <ContractFrom/>
+      <Footer/>
+      
+
+      <button style={{color:'red', background:'skyblue'}}> Conformation</button>
+
+        {(()=>{
+         if (marks>=60 && marks<100){
+          return <h1 style={{color:'pink'}}> very good result</h1>
+         }
+
+        }
+        )()} 
+         
+    
+    </div>
+
+   
+
+   
+  );
+};
+
+export default App;
